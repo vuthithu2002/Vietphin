@@ -73,6 +73,9 @@ bun run dev      # Vite only
 
 ### Build
 
+The Git checkout must contain `src/`, including `src/data/`. Vite reads
+`src/main.tsx` from the checkout; the project ZIP is not a build input.
+
 ```bash
 bunx vite build
 ```
