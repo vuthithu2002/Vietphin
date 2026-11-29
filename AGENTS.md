@@ -16,7 +16,7 @@ Update this table after deploying. Also set `VITE_VIETPHIN_ADDRESS` in `.env`.
 
 - Single VietPhin.sol contract handles orders + loyalty (no separate token — points are a mapping).
 - Frontend keeps orders in React context (in-memory). On-chain events can be indexed post-deploy to hydrate state across sessions.
-- Staff dashboard: connect the owner wallet to open it. The contract enforces owner permissions for on-chain status updates.
+- Staff dashboard: password-protected (demo password: `vietphin2026`). On-chain status updates require the owner wallet.
 - USDC address: `0x3600000000000000000000000000000000000000` (Arc Testnet). Read from `@/onchain-facts` — never hardcoded in application code.
 - The `placeOrder` function requires a future `pickupTime`. Frontend enforces ≥15 min minimum.
 - Menu categories: Vietnamese Coffee, Milk Tea (Trà Sữa), Tea (Trà), Pastries & Cakes (Bánh), Sandwiches (Bánh Mì), Desserts. Prices 2.00–3.50 USDC.
