@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: viet-phin
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: DATA_DIR
+        value: /data
+      - key: VITE_VIETPHIN_ADDRESS
+        value: 0xc2200431c4058be1cbed73b85222c1ac52e02c5e
+    disk:
+      name: vietphin-data
+      mountPath: /data
+      sizeGB: 1

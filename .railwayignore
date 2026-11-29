@@ -1,0 +1,10 @@
+# Never upload these to Railway
+.env
+.env.*
+node_modules
+contracts/cache
+contracts/out
+contracts/lib
+contracts/test
+contracts/test-integration
+.git
